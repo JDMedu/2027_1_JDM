@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>2027 예비고1 1과정 안내 · 정동민국어논술학원</title>
 <meta name="description" content="모의고사 클리닉 · 특별주문 주차과제집 · 일취월장 — 2027 예비고1 1과정 안내">
 <meta property="og:type" content="website">
@@ -12,19 +12,23 @@
 <style>
 body { margin: 0; background: #d9d9d9; font-family: "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
 nav { position: sticky; top: 0; z-index: 1; display: flex; background: #111; }
-nav a { flex: 1; padding: 12px 2px; color: #fff; text-align: center; font-size: 13px; font-weight: 700; text-decoration: none; }
+nav a { flex: 1; display: flex; align-items: center; justify-content: center; padding: 8px 2px; color: #fff; text-align: center; font-size: 13px; line-height: 1.35; font-weight: 700; text-decoration: none; }
+nav a + a { border-left: 1px solid #666; }
 nav a:focus-visible { outline: 3px solid #d42a20; outline-offset: -3px; }
 main { max-width: 600px; margin: 0 auto; padding: 8px 0 24px; }
-section { scroll-margin-top: 44px; }
+section { scroll-margin-top: 60px; }
 figure { margin: 0 0 8px; background: #fff; }
 img { display: block; width: 100%; height: auto; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: pre-wrap; }
-footer { text-align: center; font-size: 12px; color: #555; padding: 0 0 24px; }
+footer { text-align: center; font-size: 12px; color: #555; padding: 0 0 96px; }
+.call { position: fixed; left: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 2; display: block; width: 110px; padding: 6px 8px; background: #fff; border: 1px solid #bbb; border-radius: 10px; }
+.call img { width: 100%; }
+.call:focus-visible { outline: 3px solid #d42a20; outline-offset: 2px; }
 </style>
 </head>
 <body>
 <nav aria-label="브로셔 바로가기">
-<a href="#s1">요약</a><a href="#s2">모의고사 클리닉</a><a href="#s3">특별주문</a><a href="#s4">일취월장</a>
+<a href="#s1">요약</a><a href="#s2">모의고사<br>클리닉</a><a href="#s3">특별주문<br>주차과제집</a><a href="#s4">일취월장<br>시조집</a>
 </nav>
 <main>
 <h1 class="sr">2027 예비고1 1과정 안내</h1>
@@ -947,6 +951,7 @@ footer { text-align: center; font-size: 12px; color: #555; padding: 0 0 24px; }
 2027 예비고1 국어</figcaption></figure>
 </section>
 </main>
+<a class="call" href="tel:031-383-0776" aria-label="정동민국어논술학원에 전화 걸기 031-383-0776"><img src="img/logo.webp" width="360" height="182" alt=""></a>
 <footer>정동민국어논술학원 · 2027 예비고1 국어</footer>
 </body>
 </html>
